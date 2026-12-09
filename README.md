@@ -1,1 +1,1 @@
-# Lab-19---Library-Checkout-System
+# 📚 Lab: Library Checkout System (`Book` & `LibraryMember`)
